@@ -1,0 +1,14 @@
+<resources>
+    <string name="ap_name">Kitchen Timer</string>
+    <string name="title_home">Kitchen Timer</string>
+    <string name="btn_start">Start Sequence</string>
+    <string name="btn_edit">Edit Tasks</string>
+    <string name="app_name">Task App</string>
+    <string name="back">Back</string>
+    <string name="enter_task_name">Enter Task Name</string>
+    <string name="enter_duration">Enter Duration (seconds)</string>
+    <string name="save_task">Save Task</string>
+    <string name="a_name">MyApp</string>
+    <string name="current_task">Current Task</string>
+    <string name="time_left">00:00</string>
+</resources>
